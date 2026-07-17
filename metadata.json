@@ -1,0 +1,6 @@
+{
+  "name": "Maév Esmalteria",
+  "description": "Landing page institucional premium e de alta performance para a Maév Esmalteria & Estética Facial",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
